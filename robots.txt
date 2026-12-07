@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khileshsahu0624.github.io/portfolio/sitemap.xml
